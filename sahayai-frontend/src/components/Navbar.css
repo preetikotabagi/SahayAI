@@ -1,0 +1,275 @@
+/* ===========================
+   NAVBAR
+=========================== */
+
+.custom-navbar{
+
+    padding:28px 0;
+
+    background:
+    linear-gradient(
+    135deg,
+    #0d6efd,
+    #4d8dff,
+    #78b5ff);
+
+    position:sticky;
+
+    top:0;
+
+    z-index:1000;
+
+    overflow:hidden;
+
+}
+
+/* Animated background */
+
+.custom-navbar::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:450px;
+
+    height:450px;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.08);
+
+    top:-220px;
+
+    left:-120px;
+
+    filter:blur(10px);
+
+}
+
+.custom-navbar::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:350px;
+
+    height:350px;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.05);
+
+    right:-120px;
+
+    top:-120px;
+
+}
+
+/* White glass navbar */
+
+.nav-container{
+
+    width:88%;
+
+    max-width:1300px;
+
+    margin:auto;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:22px 38px;
+
+    background:rgba(255,255,255,.94);
+
+    backdrop-filter:blur(20px);
+
+    border-radius:24px;
+
+    box-shadow:
+    0 15px 45px rgba(0,0,0,.15);
+
+}
+
+/* Logo */
+
+.logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:14px;
+
+    text-decoration:none;
+
+    color:#1148a9;
+
+    font-size:2rem;
+
+    font-weight:800;
+
+    letter-spacing:.5px;
+
+    transition:.35s;
+
+}
+
+.logo:hover{
+
+    transform:scale(1.03);
+
+    color:#0d6efd;
+
+}
+
+.rocket{
+
+    font-size:2rem;
+
+    animation:rocketFloat 3s ease-in-out infinite;
+
+}
+
+/* Buttons */
+
+.nav-buttons{
+
+    display:flex;
+
+    gap:16px;
+
+}
+
+.nav-btn{
+
+    text-decoration:none;
+
+    border:none;
+
+    cursor:pointer;
+
+    padding:13px 28px;
+
+    border-radius:12px;
+
+    font-size:1rem;
+
+    font-weight:700;
+
+    transition:.35s;
+
+}
+
+/* Profile/Login */
+
+.secondary{
+
+    color:#0d6efd;
+
+    background:white;
+
+    border:2px solid #0d6efd;
+
+}
+
+.secondary:hover{
+
+    background:#0d6efd;
+
+    color:white;
+
+    transform:translateY(-3px);
+
+    box-shadow:0 12px 25px rgba(13,110,253,.30);
+
+}
+
+/* Register */
+
+.primary{
+
+    background:#ffb703;
+
+    color:#222;
+
+}
+
+.primary:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 12px 25px rgba(255,183,3,.40);
+
+}
+
+/* Logout */
+
+.danger{
+
+    background:#dc3545;
+
+    color:white;
+
+}
+
+.danger:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 12px 25px rgba(220,53,69,.35);
+
+}
+
+/* Rocket Animation */
+
+@keyframes rocketFloat{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-6px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    .nav-container{
+
+        flex-direction:column;
+
+        gap:20px;
+
+    }
+
+    .nav-buttons{
+
+        width:100%;
+
+        justify-content:center;
+
+        flex-wrap:wrap;
+
+    }
+
+}
